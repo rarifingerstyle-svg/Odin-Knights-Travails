@@ -1,0 +1,59 @@
+/* Custom Square Styling */
+.square-light {
+  background-color: #1e293b;
+}
+
+.square-dark {
+  background-color: #0f172a;
+}
+
+.square {
+  position: relative;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.square:hover {
+  filter: brightness(1.3);
+}
+
+/* State Highlights */
+.square.is-start {
+  background-color: rgba(16, 185, 129, 0.35) !important;
+  box-shadow: inset 0 0 0 2px #34d399;
+}
+
+.square.is-target {
+  background-color: rgba(244, 63, 94, 0.35) !important;
+  box-shadow: inset 0 0 0 2px #fb7185;
+}
+
+.square.is-path {
+  background-color: rgba(6, 182, 212, 0.2) !important;
+  box-shadow: inset 0 0 0 1px #38bdf8;
+}
+
+/* Mode Button Styles */
+.mode-btn {
+  @apply py-2 px-3 rounded-xl text-xs font-semibold bg-slate-950 border border-slate-800 text-slate-400 transition-all text-left flex items-center gap-2;
+}
+
+.mode-btn.active-start {
+  @apply bg-emerald-950/40 border-emerald-500/50 text-emerald-300;
+}
+
+.mode-btn.active-target {
+  @apply bg-rose-950/40 border-rose-500/50 text-rose-300;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
