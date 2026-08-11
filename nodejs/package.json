@@ -1,0 +1,10 @@
+{
+  "name": "odin-knights-travails",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Knights Travails - Shortest Path on Chessboard using BFS for The Odin Project",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  }
+}
